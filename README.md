@@ -1,3 +1,6 @@
+> **このリポジトリは凍結しました(2026-12-04)。** エージェントは [YUZU Creator Studio](https://github.com/animede/h3-creator-studio) v2.5.0 から `creator_agent/` に同梱され、履歴ごと取り込まれています。今後の変更はそちらで行います。
+> **This repository is frozen (2026-12-04).** Since YUZU Creator Studio v2.5.0 the agent ships inside the studio as `creator_agent/` (history imported). Further development happens there.
+
 # YUZU Creator Agent
 
 **日本語** | English below
